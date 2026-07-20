@@ -5,6 +5,7 @@
 Before planning or modifying code, read:
 
 - `docs/CODEX_DEVELOPMENT_GUIDE.md`
+- `docs/GAME_DESIGN.md`tre
 
 Follow that document unless the current user request explicitly overrides it.
 
